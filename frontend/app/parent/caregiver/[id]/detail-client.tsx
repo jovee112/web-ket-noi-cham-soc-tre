@@ -68,7 +68,7 @@ export default function CaregiverDetailClient({ id }: { id: string }) {
     return (
       <div className="min-h-screen bg-slate-50 py-16 text-center text-slate-500">
         <div className="inline-block animate-spin rounded-full h-8 w-8 border-4 border-teal-500 border-t-transparent mb-4"></div>
-        <p>Đang tải thông tin chi tiết từ Database...</p>
+        <p>Đang tải...</p>
       </div>
     );
   }
@@ -286,8 +286,6 @@ export default function CaregiverDetailClient({ id }: { id: string }) {
               </Link>
 
               <div className="flex items-center justify-center gap-2 text-xs text-slate-500">
-                <PhoneCall className="w-3.5 h-3.5 text-slate-400" />
-                <span>Cần tư vấn thêm? Gọi Hotline 1900 1234</span>
               </div>
             </div>
           </div>

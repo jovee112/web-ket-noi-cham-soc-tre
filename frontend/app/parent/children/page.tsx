@@ -196,9 +196,6 @@ export default function ChildrenProfilePage() {
             <h1 className="text-3xl font-extrabold text-slate-900 tracking-tight">
               Hồ sơ trẻ nhỏ trong gia đình
             </h1>
-            <p className="mt-2 text-base text-slate-600 leading-relaxed">
-              Dữ liệu được lưu trữ trực tiếp trên cơ sở dữ liệu Supabase PostgreSQL.
-            </p>
           </div>
 
           <button
@@ -450,7 +447,7 @@ export default function ChildrenProfilePage() {
                     type="submit"
                     className="h-12 px-6 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-base shadow-sm transition"
                   >
-                    {editingChild ? "Lưu thay đổi vào Database" : "Tạo hồ sơ và Lưu vào Database"}
+                    {editingChild ? "Lưu thay đổi vào Database" : "Lưu"}
                   </button>
                 </div>
               </form>
